@@ -1,0 +1,68 @@
+# --- Godot ---
+# Fichier de configuration du projet
+!project.godot
+
+# Garde les scripts et scènes
+!*.gd
+!*.gdshader
+!*.tscn
+!*.tres
+!*.res
+!*.cfg
+!*.cs
+
+# Ignore les fichiers générés automatiquement
+.import/
+export.cfg
+export_presets.cfg
+.icon.png
+
+# --- Assets lourds (à ignorer) ---
+# Images
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tga
+*.webp
+
+# Audio
+*.wav
+*.ogg
+*.mp3
+*.flac
+
+# Vidéos
+*.mp4
+*.webm
+*.avi
+*.mov
+
+# Fonts
+*.ttf
+*.otf
+*.fnt
+
+# 3D
+*.obj
+*.fbx
+*.dae
+*.gltf
+*.glb
+*.blend
+
+# --- Systèmes d'exploitation ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / Éditeurs ---
+.vscode/
+.idea/
+*.iml
+
+# --- Build outputs ---
+bin/
+build/
+dist/
+
